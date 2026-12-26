@@ -1,4 +1,4 @@
-// Name: Benn Clark Bentil | Student ID: YOUR_ID | Question 4
+// Name: Benn Clark Bentil  Student ID: 22465453  Question 4
 public class PushNotification extends Notification {
     public PushNotification(String recipient, String message) {
         super(recipient, message);
